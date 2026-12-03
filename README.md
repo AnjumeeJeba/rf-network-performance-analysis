@@ -7,6 +7,47 @@
 ![LTE](https://img.shields.io/badge/Wireless_Communication-LTE-blue)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?logo=jupyter&logoColor=white)
 
+## Statistical Analysis
+
+### Empirical Cumulative Distribution Function (ECDF)
+
+The empirical CDF represents the proportion of
+measurement samples that are less than or equal
+to a specified value.
+
+$$
+\hat{F}_n(x)=\frac{1}{n}\sum_{i=1}^{n}
+\mathbf{1}(X_i\leq x)
+$$
+
+CDF analysis is used to compare throughput and
+RF signal quality distributions across different
+antenna diversity configurations.
+
+### Mean Throughput
+
+The average throughput is calculated as:
+
+$$
+\bar{T}=\frac{1}{N}\sum_{i=1}^{N}T_i
+$$
+
+Missing measurement values are excluded from
+the statistical calculations.
+
+### Antenna Diversity
+
+Space diversity uses physically separated antenna
+elements to exploit differences in received signals.
+
+Polarization diversity uses differently polarized
+antenna elements to reduce the impact of correlated
+fading.
+
+The effectiveness of diversity depends on antenna
+correlation, propagation conditions, branch power
+imbalance and receiver implementation.
+
 ## Overview
 
 This project investigates the performance of antenna
@@ -150,7 +191,7 @@ MATLAB implementation.
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/rf-network-performance-analysis.git
+git clone https://github.com/AnjumeeJeba/rf-network-performance-analysis.git
 cd rf-network-performance-analysis
 pip install -r requirements.txt
 ```
